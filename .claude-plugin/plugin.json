@@ -1,1 +1,1 @@
-{ "name": "task-progress", "version": "0.1.0", "description": "A pane beside the chat with a 0-100% bar for the current task list and an ETA.", "types": "./types/index.d.ts" }
+{ "name": "task-progress", "version": "0.2.0", "description": "An animated progress bar above the prompt (and a pane) with 0-100% from the task list steps and a live ETA.", "types": "./types/index.d.ts" }
