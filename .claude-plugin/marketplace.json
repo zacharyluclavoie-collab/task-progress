@@ -1,0 +1,5 @@
+{
+  "name": "task-progress",
+  "owner": { "name": "zacharyluclavoie-collab" },
+  "plugins": [{ "name": "task-progress", "source": "./" }]
+}
